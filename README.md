@@ -11,6 +11,7 @@ I build full-stack apps and AI agents, and I measure whether they actually work.
 
 | Project | What it shows |
 |---|---|
+| [**ScrapeSearch**](https://github.com/suyash503/scrapesearch) | Scrapy + Selenium → MySQL → Elasticsearch → Django REST → React. Typo-tolerant, faceted search with zero-downtime reindexing. "harry poter": 0 rows with MySQL `LIKE`, 11 hits with Elasticsearch. 75 tests. |
 | [**Placement RAG Assistant**](https://github.com/suyash503/placement-rag) | Hybrid vector + BM25 retrieval with cross-encoder reranking over 3,000+ recruitment records. On a 33-question test set: hit-rate 0.83 → 0.97, MRR 0.75 → 0.90. |
 | [**Smart Doctor AI**](https://github.com/suyash503/Smart-doctor-appointment-system) | Chat and voice booking agent on my own MCP server: FastAPI, Groq, Deepgram. [Live demo](https://smart-doctor-ai.vercel.app/) |
 | [**Competition Platform**](https://github.com/suyash503/feedants-competition-platform) | Expo + Node + MongoDB. 1,000 users racing for 20 seats get exactly 20 winners. 45 tests + load test in CI. |
@@ -21,6 +22,6 @@ I build full-stack apps and AI agents, and I measure whether they actually work.
 ### Stack
 
 **AI:** LangChain · LangGraph · MCP · RAG · vector databases · Groq / Gemini<br>
-**Backend:** Node.js · NestJS · Express · FastAPI · Kotlin/Java (Micronaut)<br>
+**Backend:** Django (DRF) · FastAPI · Node.js · NestJS · Express · Kotlin/Java (Micronaut)<br>
 **Frontend:** React · Next.js · TypeScript · React Native (Expo) · Tailwind<br>
-**Data & infra:** PostgreSQL · MySQL · MongoDB · Docker · Kubernetes (GKE) · GitHub Actions
+**Data & infra:** PostgreSQL · MySQL · MongoDB · Elasticsearch · Docker · Kubernetes (GKE) · GitHub Actions
