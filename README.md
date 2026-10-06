@@ -12,6 +12,7 @@ I build full-stack apps and AI agents, and I measure whether they actually work.
 | Project | What it shows |
 |---|---|
 | [**ScrapeSearch**](https://github.com/suyash503/scrapesearch) | Scrapy + Selenium → MySQL → Elasticsearch → Django REST → React. Typo-tolerant, faceted search with zero-downtime reindexing. "harry poter": 0 rows with MySQL `LIKE`, 11 hits with Elasticsearch. 75 tests. |
+| [**StoreRate**](https://github.com/suyash503/roxiler-store-ratings) | Store ratings with admin, user and owner roles: NestJS, PostgreSQL (Prisma), React. Business rules enforced as database constraints, 127 tests, CI with a Docker Compose smoke test. |
 | [**Placement RAG Assistant**](https://github.com/suyash503/placement-rag) | Hybrid vector + BM25 retrieval with cross-encoder reranking over 3,000+ recruitment records. On a 33-question test set: hit-rate 0.83 → 0.97, MRR 0.75 → 0.90. |
 | [**Smart Doctor AI**](https://github.com/suyash503/Smart-doctor-appointment-system) | Chat and voice booking agent on my own MCP server: FastAPI, Groq, Deepgram. [Live demo](https://smart-doctor-ai.vercel.app/) |
 | [**Competition Platform**](https://github.com/suyash503/feedants-competition-platform) | Expo + Node + MongoDB. 1,000 users racing for 20 seats get exactly 20 winners. 45 tests + load test in CI. |
