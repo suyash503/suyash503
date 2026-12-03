@@ -1,5 +1,7 @@
 # Hi, I'm Suyash 👋
 
+![Profile views](https://komarev.com/ghpvc/?username=suyash503&label=Profile%20views&color=0e75b6&style=flat)
+
 Full-stack & AI engineer · B.Tech IT '27 at AKGEC, Ghaziabad.
 I build full-stack apps and AI agents, and I measure whether they actually work.
 
@@ -26,6 +28,3 @@ I build full-stack apps and AI agents, and I measure whether they actually work.
 **Backend:** Django (DRF) · FastAPI · Node.js · NestJS · Express · Kotlin/Java (Micronaut)<br>
 **Frontend:** React · Next.js · TypeScript · React Native (Expo) · Tailwind<br>
 **Data & infra:** PostgreSQL · MySQL · MongoDB · Elasticsearch · Docker · Kubernetes (GKE) · GitHub Actions
-
-
-![Profile views](https://komarev.com/ghpvc/?username=suyash503&label=Profile%20views&color=0e75b6&style=flat)
