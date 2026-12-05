@@ -5,7 +5,7 @@
 Full-stack & AI engineer · B.Tech IT '27 at AKGEC, Ghaziabad.
 I build full-stack apps and AI agents, and I measure whether they actually work.
 
-📌 Open to **SDE / AI Engineer internships** · [LinkedIn](https://www.linkedin.com/in/suyash503/) · [Portfolio](https://el-portafolio-beta.vercel.app) · 📧 suyashsingh2711@gmail.com
+📌 Open to **SDE / AI Engineer internships** · [LinkedIn](https://www.linkedin.com/in/suyash503/) · [Portfolio](https://suyash503.vercel.app) · 📧 suyashsingh2711@gmail.com
 
 ---
 
